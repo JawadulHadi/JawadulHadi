@@ -20,7 +20,7 @@
 
 </div>
 
-**Eight-plus years building multi-tenant SaaS backends in NestJS, TypeScript, and PostgreSQL. I design AI features to fail predictably: a three-tier fallback of retry, retrieval, and a rule-based floor keeps them working through provider outages.Backend Lead Engineer at MicroAgility Services, Jan 2024 – Present. Based in Islamabad (UTC+5), with working hours aligned to EST/PST for US and Canada remote teams.**
+**Eight-plus years building multi-tenant SaaS backends in NestJS, TypeScript, and PostgreSQL. I design AI features to fail predictably: a three-tier fallback of retry, retrieval, and a rule-based floor keeps them working through provider outages. Lead Backend Developer at MicroAgility until August 2026, now a part-time consultant there and looking for a full-time role. Based in Islamabad (UTC+5), used to North American working hours.**
 
 > [!IMPORTANT]
 > **Case study · [Designing for AI Failure](https://juh-bukhari.vercel.app/case-study)**
@@ -67,7 +67,7 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 | Project | What it does | Link |
 | --- | --- | --- |
 | Omni.io | Multi-tenant RAG support engine with a three-tier resilience ladder, Postgres row-level security isolation, an embeddable widget, and an MCP server. |[Live ↗](https://omniio.onrender.com) · [Source](https://github.com/JawadulHadi/omni-io) |
-| TalntFlow AI | Lightweight ATS with a Kanban pipeline, STAR scorecards, hiring analytics, and an approval-based recruiting agent on Claude with a rules fallback. | [Live ↗](https://talntflow-ai.vercel.app) · [Source](https://github.com/JawadulHadi/omni) |
+| TalntFlow AI | Lightweight ATS with a Kanban pipeline, STAR scorecards, hiring analytics, and an approval-based recruiting agent on Claude with a rules fallback. | [Live ↗](https://talntflow-ai.vercel.app) · [Source](https://github.com/JawadulHadi/talentflow-ai) |
 | Scanwise | Turns scans, PDFs, and Office files into one cited summary and a source-grounded chat, with on-device OCR. | [Live ↗](https://scanwise-io.vercel.app) · [Source](https://github.com/JawadulHadi/scanwise) |
 | Catchbox | Human-in-the-loop safety net for web scrapers: failed scrapes land in an inbox, a person fixes them, and only approved records count as data. | [Live ↗](https://catch-box.vercel.app) · [Source](https://github.com/JawadulHadi/catch-box) |
 | Scrapefix | The first build of the scraper-triage dashboard: fix queue, record review, and a personal ingest key for any scraper. | [Live ↗](https://scrapio.lovable.app) · [Source](https://github.com/JawadulHadi/scrapio) |
@@ -127,7 +127,8 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 
 ### Experience
 
-- **Backend Lead Engineer**, MicroAgility Services (Pvt) Ltd. · Jan 2024 – Present · Talentnix (multi-tenant SaaS), APAC Management System (HRMS)
+- **Lead Backend Developer (Consultant, part-time)**, MicroAgility · Aug 2026 – Present · AI timesheet conversion (OCR plus Gemini), performance management backend, unified AI service
+- **Lead Backend Developer**, MicroAgility Services (Pvt) Ltd. · Jan 2024 – Aug 2026 · Talentnix (multi-tenant SaaS), APAC Management System (HRMS)
 - **Backend Software Engineer**, MicroAgility Services (Pvt) Ltd. · Mar 2022 – Jan 2024 · iAgility and AgileBrains; 99.9% uptime with zero-downtime schema migrations on live multi-tenant databases
 - **Software Engineer**, Market Icon · Aug 2018 – Mar 2022 · Distributed MEAN system on OpenStack, serverless AWS Lambda services
 
