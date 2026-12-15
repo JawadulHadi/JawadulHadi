@@ -278,63 +278,63 @@ Udemy              █                         1
 ### 1. Artificial Intelligence Fundamentals
 
 - **Issuer**: IBM
-- **Date**: 24 Feb 2026
+- **Date**: 27 Feb 2024
 - **Credential ID**: `37f8ca56-518e-4ffc-8b70-dd29db910bab`
 - **Verify**: [View badge](https://www.credly.com/badges/37f8ca56-518e-4ffc-8b70-dd29db910bab/linked_in_profile)
 
 ### 2. Cloud Computing Fundamentals Issued by IBM SkillsBuild
 
 - **Issuer**: IBM
-- **Date**: 24 Feb 2026
+- **Date**: 28 Feb 2024
 - **Credential ID**: `1da9246d-550e-4463-8926-4dd9b0661602`
 - **Verify**: [View badge](https://www.credly.com/badges/1da9246d-550e-4463-8926-4dd9b0661602/linked_in_profile)
 
 ### 3. Cybersecurity Fundamentals
 
 - **Issuer**: IBM
-- **Date**: 24 Feb 2026
+- **Date**: 28 Feb 2024
 - **Credential ID**: `50af0df4-e762-4d0e-8e0a-71eb809c9588`
 - **Verify**: [View badge](https://www.credly.com/badges/50af0df4-e762-4d0e-8e0a-71eb809c9588/linked_in_profile)
 
 ### 4. Information Technology Fundamentals
 
 - **Issuer**: IBM
-- **Date**: 24 Feb 2026
+- **Date**: 22 Feb 2024
 - **Credential ID**: `fb520a68-f279-4351-b67e-5dddea39b21e`
 - **Verify**: [View badge](https://www.credly.com/badges/fb520a68-f279-4351-b67e-5dddea39b21e/linked_in_profile)
 
 ### 5. Web Development Fundamentals
 
 - **Issuer**: IBM
-- **Date**: 24 Feb 2026
+- **Date**: 26 Feb 2024
 - **Credential ID**: `8200cfe4-fd0b-4f9f-b31d-06569ab8f445`
 - **Verify**: [View badge](https://www.credly.com/badges/8200cfe4-fd0b-4f9f-b31d-06569ab8f445/linked_in_profile)
 
 ### 6. Working in a Digital World Professional Skills
 
 - **Issuer**: IBM
-- **Date**: 24 Feb 2026
+- **Date**: 27 Feb 2024
 - **Credential ID**: `056c5fb0-f12b-4d81-ba66-68eba97b211b`
 - **Verify**: [View badge](https://www.credly.com/badges/056c5fb0-f12b-4d81-ba66-68eba97b211b/linked_in_profile)
 
 ### 7. Data Fundamentals — IBM SkillsBuild
 
 - **Issuer**: IBM
-- **Date**: 24 Mar 2026
+- **Date**: 1 Mar 2024
 - **Credential ID**: `dc86df62-aa4b-4aba-96b0-eb15d734e6d0`
 - **Verify**: [View badge](https://www.credly.com/badges/dc86df62-aa4b-4aba-96b0-eb15d734e6d0/linked_in_profile)
 
 ### 8. Explore Emerging Tech
 
 - **Issuer**: IBM
-- **Date**: 24 Mar 2026
+- **Date**: 1 Mar 2024
 - **Credential ID**: `6ed16143-e785-413f-8b7e-77b7466b3c09`
 - **Verify**: [View badge](https://www.credly.com/badges/6ed16143-e785-413f-8b7e-77b7466b3c09/linked_in_profile)
 
 ### 9. Job Application Essentials
 
 - **Issuer**: IBM
-- **Date**: 24 Mar 2026
+- **Date**: 1 Mar 2024
 - **Credential ID**: `a074c7cf-3c79-434f-bacb-4d3473525a31`
 - **Verify**: [View badge](https://www.credly.com/badges/a074c7cf-3c79-434f-bacb-4d3473525a31/linked_in_profile)
 
