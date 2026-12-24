@@ -69,7 +69,7 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 | Catchbox | Human-in-the-loop safety net for web scrapers: failed scrapes land in an inbox, a person fixes them, and only approved records count as data. | [Live ↗](https://catch-box.vercel.app) · [Source](https://github.com/JawadulHadi/catch-box) |
 | Multi-tenant RLS | NestJS API where PostgreSQL row-level security enforces tenant isolation, with no tenant filter in application queries. | [Source](https://github.com/JawadulHadi/nest-multitenant-rls) |
 | Webhook Gateway | NestJS and BullMQ service that verifies, deduplicates and delivers webhooks with retries, backoff and a dead-letter list. | [Source](https://github.com/JawadulHadi/nest-webhook-gateway) |
-| Omni.io | Multi-tenant RAG support engine with a three-tier resilience ladder, Postgres row-level security isolation, an embeddable widget, and an MCP server. |[Live ↗](https://omniio.onrender.com) · [Source](https://github.com/JawadulHadi/omni-io) |
+| Omni.io | Multi-tenant RAG support engine with a three-tier resilience ladder, Postgres row-level security isolation, an embeddable widget, and an MCP server. | [Live ↗](https://omniio.onrender.com) · [Source](https://github.com/JawadulHadi/omni-io) |
 | LLM Provider Gateway | TypeScript layer over any LLM: retry, timeout, circuit breaker, provider fallback, cost tracking and validated JSON. | [Source](https://github.com/JawadulHadi/llm-provider-gateway) |
 | TalentFlow AI | Lightweight ATS with a Kanban pipeline, STAR scorecards, hiring analytics, and an approval-based recruiting agent on Claude with a rules fallback. | [Live ↗](https://talntflow-ai.vercel.app) · [Source](https://github.com/JawadulHadi/talentflow-ai) |
 | Scanwise | Turns scans, PDFs, and Office files into one cited summary and a source-grounded chat, with on-device OCR. | [Live ↗](https://scanwise-io.vercel.app) · [Source](https://github.com/JawadulHadi/scanwise) |
@@ -168,13 +168,13 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 
 ### Credentials
 
-**74 Verified Credentials** 
-· LinkedIn Learning 23 
-· Google Cloud Skills Boost 21 
-· IBM 15 
-· Anthropic 7 
-· Microsoft Learning 6 
-· Coursera 1 
+**74 Verified Credentials**
+· LinkedIn Learning 23
+· Google Cloud Skills Boost 21
+· IBM 15
+· Anthropic 7
+· Microsoft Learning 6
+· Coursera 1
 · Udemy 1  
 → [credentials](https://juhbukhari.vercel.app/credentials) · [Certifications](./CERTIFICATIONS.md)
 
