@@ -1,7 +1,7 @@
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img alt="..." src="./assets/header-light.svg" width="100%">
+  <img alt="Jawad Ul Hadi: Lead Backend Developer, backend architecture and production AI" src="./assets/header-light.svg" width="100%">
 </picture>
 
 <p>
@@ -20,7 +20,7 @@
 
 </div>
 
-**Eight-plus years building multi-tenant SaaS backends in NestJS, TypeScript, and PostgreSQL. I design AI features to fail predictably: a three-tier fallback of retry, retrieval, and a rule-based floor keeps them working through provider outages. Lead Backend Developer at MicroAgility until August 2026, now a part-time consultant there and looking for a full-time role. Based in Islamabad (UTC+5), used to North American working hours.**
+**Eight-plus years building multi-tenant SaaS backends in NestJS, TypeScript, and PostgreSQL. I design AI features to fail predictably: a three-tier fallback of retry, retrieval, and a rule-based floor keeps them working through provider outages. Lead Backend Developer at MicroAgility until August 2026, now a part-time consultant there and looking for a full-time role. Based in Islamabad (UTC+5), available onsite, 6 PM to 3 AM.**
 
 > [!IMPORTANT]
 > **Case study · [Designing for AI Failure](https://juhbukhari.vercel.app/case-study)**
@@ -66,13 +66,13 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 
 | Project | What it does | Link |
 | --- | --- | --- |
-| Omni.io | Multi-tenant RAG support engine with a three-tier resilience ladder, Postgres row-level security isolation, an embeddable widget, and an MCP server. |[Live ↗](https://omniio.onrender.com) · [Source](https://github.com/JawadulHadi/omni-io) |
+| Catchbox | Human-in-the-loop safety net for web scrapers: failed scrapes land in an inbox, a person fixes them, and only approved records count as data. | [Live ↗](https://catch-box.vercel.app) · [Source](https://github.com/JawadulHadi/catch-box) |
 | Multi-tenant RLS | NestJS API where PostgreSQL row-level security enforces tenant isolation, with no tenant filter in application queries. | [Source](https://github.com/JawadulHadi/nest-multitenant-rls) |
-| LLM Provider Gateway | TypeScript layer over any LLM: retry, timeout, circuit breaker, provider fallback, cost tracking and validated JSON. | [Source](https://github.com/JawadulHadi/llm-provider-gateway) |
 | Webhook Gateway | NestJS and BullMQ service that verifies, deduplicates and delivers webhooks with retries, backoff and a dead-letter list. | [Source](https://github.com/JawadulHadi/nest-webhook-gateway) |
+| Omni.io | Multi-tenant RAG support engine with a three-tier resilience ladder, Postgres row-level security isolation, an embeddable widget, and an MCP server. |[Live ↗](https://omniio.onrender.com) · [Source](https://github.com/JawadulHadi/omni-io) |
+| LLM Provider Gateway | TypeScript layer over any LLM: retry, timeout, circuit breaker, provider fallback, cost tracking and validated JSON. | [Source](https://github.com/JawadulHadi/llm-provider-gateway) |
 | TalentFlow AI | Lightweight ATS with a Kanban pipeline, STAR scorecards, hiring analytics, and an approval-based recruiting agent on Claude with a rules fallback. | [Live ↗](https://talntflow-ai.vercel.app) · [Source](https://github.com/JawadulHadi/talentflow-ai) |
 | Scanwise | Turns scans, PDFs, and Office files into one cited summary and a source-grounded chat, with on-device OCR. | [Live ↗](https://scanwise-io.vercel.app) · [Source](https://github.com/JawadulHadi/scanwise) |
-| Catchbox | Human-in-the-loop safety net for web scrapers: failed scrapes land in an inbox, a person fixes them, and only approved records count as data. | [Live ↗](https://catch-box.vercel.app) · [Source](https://github.com/JawadulHadi/catch-box) |
 | Scrapefix | The first build of the scraper-triage dashboard: fix queue, record review, and a personal ingest key for any scraper. | [Live ↗](https://scrapio.lovable.app) · [Source](https://github.com/JawadulHadi/scrapio) |
 | Taskmaster Agent | Hackathon entry: an event-driven HR operations agent on Genkit and Gemini over Pub/Sub, with a manager-approval pause when it finds a policy violation. | [Source](https://github.com/JawadulHadi/taskmaster-agent) |
 | GitHub Glow-Up | Workspace for repository documentation: README drafts, code reports that separate verified facts from AI interpretation, and publishing to GitHub. | [Live ↗](https://repo-glow-io.lovable.app) · [Source](https://github.com/JawadulHadi/git-glow) |
@@ -91,6 +91,7 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 <a href="https://nestjs.com"><img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"></a>
 <a href="https://nodejs.org"><img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"></a>
 <a href="https://www.typescriptlang.org"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"></a>
+<img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
 <a href="https://expressjs.com"><img alt="Express.js" src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white"></a>
 <a href="https://www.python.org"><img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"></a>
 <a href="https://fastapi.tiangolo.com"><img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"></a>
@@ -110,12 +111,18 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 <a href="https://www.anthropic.com"><img alt="Anthropic" src="https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white"></a>
 <a href="https://www.anthropic.com/claude-code"><img alt="Claude Code" src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white"></a>
 <a href="https://github.com/features/copilot"><img alt="GitHub Copilot" src="https://img.shields.io/badge/GitHub%20Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white"></a>
+<img alt="OCR pipelines" src="https://img.shields.io/badge/OCR%20pipelines-0A0A0A?style=flat-square">
+<img alt="RAG" src="https://img.shields.io/badge/RAG-0A0A0A?style=flat-square">
+<img alt="MCP servers" src="https://img.shields.io/badge/MCP%20servers-0A0A0A?style=flat-square">
+<img alt="Provider fallback" src="https://img.shields.io/badge/Provider%20fallback-0A0A0A?style=flat-square">
+<img alt="AI cost tracking" src="https://img.shields.io/badge/AI%20cost%20tracking-0A0A0A?style=flat-square">
 
 **Architecture** -
 <img alt="Multi-tenant SaaS" src="https://img.shields.io/badge/Multi--tenant%20SaaS-0A0A0A?style=flat-square">
 <img alt="Microservices" src="https://img.shields.io/badge/Microservices-0A0A0A?style=flat-square">
 <img alt="Event-Driven" src="https://img.shields.io/badge/Event--Driven-0A0A0A?style=flat-square">
 <img alt="REST API" src="https://img.shields.io/badge/REST%20API-0A0A0A?style=flat-square">
+<img alt="System design" src="https://img.shields.io/badge/System%20design-0A0A0A?style=flat-square">
 <a href="https://graphql.org"><img alt="GraphQL" src="https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white"></a>
 
 **Cloud & Delivery** -
@@ -128,21 +135,47 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 <a href="https://jestjs.io"><img alt="Jest" src="https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white"></a>
 <a href="https://oauth.net/2/"><img alt="OAuth 2.0 / JWT" src="https://img.shields.io/badge/OAuth%202.0%20%2F%20JWT-3C3C3D?style=flat-square&logo=jsonwebtokens&logoColor=white"></a>
 
+**Leadership** - code review, mentoring, architecture decision records, turning requirements into delivery plans
+
 ### Experience
 
-- **Lead Backend Developer (Consultant, part-time)**, MicroAgility · Aug 2026 – Present · AI timesheet conversion (OCR plus Gemini), performance management backend, unified AI service
-- **Lead Backend Developer**, MicroAgility Services (Pvt) Ltd. · Jan 2024 – Aug 2026 · Talentnix (multi-tenant SaaS), APAC Management System (HRMS)
-- **Backend Software Engineer**, MicroAgility Services (Pvt) Ltd. · Mar 2022 – Jan 2024 · iAgility and AgileBrains; 99.9% uptime with zero-downtime schema migrations on live multi-tenant databases
-- **Software Engineer**, Market Icon · Aug 2018 – Mar 2022 · Distributed MEAN system on OpenStack, serverless AWS Lambda services
+**Lead Backend Developer (Consultant, part-time)** · MicroAgility APAC · Aug 2026 – Present
+
+- AI timesheet conversion for scanned, photographed and handwritten timesheets: OCR plus Gemini vision, fallback, review gating and audit log
+- Backend of a new performance management system: review cycles, role-based assessor forms, weighted scoring, dashboards and reminders
+- Every HRMS AI call moved behind one service; Node.js 20 to 24 upgrade with 691 of 691 tests passing
+
+**Lead Backend Developer** · MicroAgility Services (Pvt) Ltd. · Jan 2024 – Aug 2026
+
+- Talentnix (multi-tenant ATS): AI gateway, tenant isolation, and about 28 backend modules built with Claude Code and Gemini 2.5 Flash
+- APAC Management System (HRMS) and client projects
+- GitHub Actions CI/CD with automated test gates; mentored three associate backend developers
+
+**Backend Software Engineer** · MicroAgility Services (Pvt) Ltd. · Mar 2022 – Jan 2024
+
+- iAgility and AgileBrains on a MEAN microservices stack; 99.9% uptime with zero-downtime schema migrations
+- REST and GraphQL refactoring that improved data retrieval speed by about 40%
+
+**Software Engineer** · Market Icon · Aug 2018 – Mar 2022
+
+- Primary full-stack developer on a large MEAN system on OpenStack; serverless AWS Lambda services; Express.js, FastAPI and Django REST APIs
+
+### Education
+
+**B.S. Computer Science** · Government College University, Faisalabad · 2014 – 2018
+
+**Languages:** English (professional working proficiency), Urdu (native)
 
 ### Credentials
 
 **74 Verified Credentials** 
 · LinkedIn Learning 23 
-· Google Cloud Skills Boost 20 
-· IBM 14 
+· Google Cloud Skills Boost 21 
+· IBM 15 
 · Anthropic 7 
-· Microsoft Learning 6  
+· Microsoft Learning 6 
+· Coursera 1 
+· Udemy 1  
 → [credentials](https://juhbukhari.vercel.app/credentials) · [Certifications](./CERTIFICATIONS.md)
 
 <div align="center">
