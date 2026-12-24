@@ -20,11 +20,11 @@
 
 </div>
 
-**Eight-plus years building multi-tenant SaaS backends in NestJS, TypeScript, and PostgreSQL. I design AI features to fail predictably: a three-tier fallback of retry, retrieval, and a rule-based floor keeps them working through provider outages. Lead Backend Developer at MicroAgility until August 2026, now a part-time consultant there and looking for a full-time role. Based in Islamabad (UTC+5), available onsite, 6 PM to 3 AM.**
+**Lead Backend Developer with eight-plus years building multi-tenant SaaS and internal business systems in NestJS, TypeScript, PostgreSQL and MongoDB. I led the backend of Talentnix and MicroAgility's HRMS full-time until August 2026, mentored three associate developers, and still consult on both part-time. I design AI features and third-party integrations to fail predictably: a three-tier fallback of retry, retrieval and a rule-based floor keeps them working through provider outages. Looking for a full-time engineering lead role. Based in Islamabad (UTC+5), available onsite, 6 PM to 3 AM.**
 
 > [!IMPORTANT]
-> **Case study · [Designing for AI Failure](https://juhbukhari.vercel.app/case-study)**
-> How the Talentnix AI gateway kept answering through live LLM outages: Retry across OpenAI, Gemini and Anthropic → RAG Fallback → Rule-Based Floor. Result: **zero AI failures during live LLM outages**.
+> **Case study · [Talentnix, in three parts](https://juhbukhari.vercel.app/talentnix)**
+> The platform, then Designing for AI Failure parts 1 and 2. How the Talentnix AI gateway kept answering through live LLM outages: Retry across OpenAI, Gemini and Anthropic → RAG Fallback → Rule-Based Floor. Result: **zero AI failures during live LLM outages**.
 
 ### Impact, in numbers
 
@@ -39,7 +39,7 @@
 
 ### Agentic loops I build
 
-**One agent: plan, act, observe, reflect.** Each pass ends in Reflect: loop again with what was learned, or stop and respond. Illustrative run from the internal ATS (Claude Code + Gemini 2.5 Flash).
+**One agent: plan, act, observe, reflect.** Each pass ends in Reflect: loop again with what was learned, or stop and respond. Illustrative run from the Talentnix ATS (Claude Code + Gemini 2.5 Flash).
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/agent-loop-dark.svg">
@@ -66,16 +66,15 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 
 | Project | What it does | Link |
 | --- | --- | --- |
-| Catchbox | Human-in-the-loop safety net for web scrapers: failed scrapes land in an inbox, a person fixes them, and only approved records count as data. | [Live ↗](https://catch-box.vercel.app) · [Source](https://github.com/JawadulHadi/catch-box) |
 | Multi-tenant RLS | NestJS API where PostgreSQL row-level security enforces tenant isolation, with no tenant filter in application queries. | [Source](https://github.com/JawadulHadi/nest-multitenant-rls) |
 | Webhook Gateway | NestJS and BullMQ service that verifies, deduplicates and delivers webhooks with retries, backoff and a dead-letter list. | [Source](https://github.com/JawadulHadi/nest-webhook-gateway) |
-| Omni.io | Multi-tenant RAG support engine with a three-tier resilience ladder, Postgres row-level security isolation, an embeddable widget, and an MCP server. | [Live ↗](https://omniio.onrender.com) · [Source](https://github.com/JawadulHadi/omni-io) |
 | LLM Provider Gateway | TypeScript layer over any LLM: retry, timeout, circuit breaker, provider fallback, cost tracking and validated JSON. | [Source](https://github.com/JawadulHadi/llm-provider-gateway) |
+| Catchbox | Human-in-the-loop safety net for web scrapers: failed scrapes land in an inbox, a person fixes them, and only approved records count as data. | [Live ↗](https://catch-box.vercel.app) · [Source](https://github.com/JawadulHadi/catch-box) |
+| Omni.io | Multi-tenant RAG support engine with a three-tier resilience ladder, Postgres row-level security isolation, an embeddable widget, and an MCP server. | [Live ↗](https://omniio.onrender.com) · Source private |
 | TalentFlow AI | Lightweight ATS with a Kanban pipeline, STAR scorecards, hiring analytics, and an approval-based recruiting agent on Claude with a rules fallback. | [Live ↗](https://talntflow-ai.vercel.app) · [Source](https://github.com/JawadulHadi/talentflow-ai) |
 | Scanwise | Turns scans, PDFs, and Office files into one cited summary and a source-grounded chat, with on-device OCR. | [Live ↗](https://scanwise-io.vercel.app) · [Source](https://github.com/JawadulHadi/scanwise) |
-| Scrapefix | The first build of the scraper-triage dashboard: fix queue, record review, and a personal ingest key for any scraper. | [Live ↗](https://scrapio.lovable.app) · [Source](https://github.com/JawadulHadi/scrapio) |
-| Taskmaster Agent | Hackathon entry: an event-driven HR operations agent on Genkit and Gemini over Pub/Sub, with a manager-approval pause when it finds a policy violation. | [Source](https://github.com/JawadulHadi/taskmaster-agent) |
-| GitHub Glow-Up | Workspace for repository documentation: README drafts, code reports that separate verified facts from AI interpretation, and publishing to GitHub. | [Live ↗](https://repo-glow-io.lovable.app) · [Source](https://github.com/JawadulHadi/git-glow) |
+| Agent in Loop | A tool-calling agent in about 250 lines of plain Python, with no framework, to show exactly what an agent is. | [Source](https://github.com/JawadulHadi/agent-in-loop) |
+| MCP e-sign mock | MCP server for a mock e-signature workflow, with a human approval gate on anything that sends mail or cancels a document. | [Source](https://github.com/JawadulHadi/mcp-server-esign-mock) |
 | Verdict | Tamper-evident decision engine that issues hash-chained, signed reasoning receipts for EU AI Act record-keeping. | [Live ↗](https://qeloma-verdict.vercel.app/) · [Source](https://github.com/Qeloma/qeloma-verdict) |
 | Lens Studio | Summarise, extract, and compare across PDFs, DOCX, and images on Gemini, with deterministic fallbacks. | [Live ↗](https://qelomalens.vercel.app/) · [Source](https://github.com/Qeloma/qeloma_lens_studio) |
 | Voice Studio | Real-time voice analyst on the Gemini Live API that answers from your own documents. | [Live ↗](https://qeloma-voice.vercel.app/) · [Source](https://github.com/Qeloma/qeloma_voice_studio) |
@@ -142,13 +141,14 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 **Lead Backend Developer (Consultant, part-time)** · MicroAgility APAC · Aug 2026 – Present
 
 - AI timesheet conversion for scanned, photographed and handwritten timesheets: OCR plus Gemini vision, fallback, review gating and audit log
-- Backend of a new performance management system: review cycles, role-based assessor forms, weighted scoring, dashboards and reminders
+- Backend of a new performance management system: review cycles, role-based assessor forms, weighted scoring, dashboards and reminders; in production since November 2026
+- IT help desk backend: 30 endpoints for tickets, client organizations, settings and email templates, with real-time notifications
 - Every HRMS AI call moved behind one service; Node.js 20 to 24 upgrade with 691 of 691 tests passing
 
 **Lead Backend Developer** · MicroAgility Services (Pvt) Ltd. · Jan 2024 – Aug 2026
 
-- Talentnix (multi-tenant ATS): AI gateway, tenant isolation, and about 28 backend modules built with Claude Code and Gemini 2.5 Flash
-- APAC Management System (HRMS) and client projects
+- Led the backend of Talentnix (multi-tenant ATS): AI gateway, tenant isolation, and about 28 backend modules built with Claude Code and Gemini 2.5 Flash
+- Led the backend of the APAC Management System (HRMS) and client projects
 - GitHub Actions CI/CD with automated test gates; mentored three associate backend developers
 
 **Backend Software Engineer** · MicroAgility Services (Pvt) Ltd. · Mar 2022 – Jan 2024
@@ -168,15 +168,14 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 
 ### Credentials
 
-**74 Verified Credentials**
+**98 Verified Credentials**
 · LinkedIn Learning 23
 · Google Cloud Skills Boost 21
-· IBM 15
-· Anthropic 7
-· Microsoft Learning 6
-· Coursera 1
-· Udemy 1  
-→ [credentials](https://juhbukhari.vercel.app/credentials) · [Certifications](./CERTIFICATIONS.md)
+· Anthropic 21
+· Microsoft Learning 15
+· IBM 14
+· Other 4  
+→ Full list on the [credentials page](https://juhbukhari.vercel.app/credentials). [CERTIFICATIONS.md](./CERTIFICATIONS.md) lists 75 of them with credential IDs.
 
 <div align="center">
 
@@ -184,7 +183,7 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0A0A0A?style=flat-square&logo=vercel&logoColor=white)](https://juhbukhari.vercel.app)
 [![Résumé](https://img.shields.io/badge/Résumé-4B5563?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjMuNjMgMTUuM2MtLjcxLS43NDUtMi4xNjYtMS4xNy00LjIyNC0xLjE3LTEuMSAwLTIuMzc3LjEwNi0zLjc2MS4zNTRhMTkuNDQzIDE5LjQ0MyAwIDAgMS0yLjMwNy0yLjY2MWMtLjUzMi0uNzEtLjk5NC0xLjQ5LTEuNDItMi4yMzYuODE3LTIuNDg0IDEuMjA3LTQuNTA3IDEuMjA3LTUuOTYyIDAtMS42MzItLjYwMy0zLjMzNi0yLjM0Mi0zLjMzNi0uNTMyIDAtMS4wNjUuMzItMS4zNDkuNzgxLS43OCAxLjM4NC0uNDI1IDQuNC45MjMgNy4zODFhNjAuMjc3IDYwLjI3NyAwIDAgMS0xLjcwMyA0LjUwN2MtLjU2OCAxLjM0OS0xLjIwNyAyLjczMy0xLjkxNyA0LjAxQzIuODM0IDE4LjUzLjMxNCAyMC4zNC4wMyAyMS43NThjLS4xMDYuNTMzLjA3MSAxLjAzLjQ2MiAxLjQyLjE0Mi4xMDcuNjM5LjUzMyAxLjQ5LjUzMyAyLjU5IDAgNS4zMjMtNC4xODggNi43MDctNi43MDcgMS4wNjUtLjM1NSAyLjEzLS43MSAzLjE5NC0uOTk0YTM0Ljk2MyAzNC45NjMgMCAwIDEgMy40MDctLjc0NWMyLjczMiAyLjQ0OCA1LjE0NSAyLjgzOSA2LjM1MiAyLjgzOSAxLjQ5IDAgMi4wMjMtLjYwNCAyLjItMS4xLjMyLS42NC4xMDYtMS4zNDktLjIxMy0xLjcwNHptLTEuNDIgMS4wM2MtLjEwNy41MzItLjY0Ljg4Ny0xLjM4NC44ODctLjIxMyAwLS4zOS0uMDM2LS42MDQtLjA3MS0xLjM0OC0uMzItMi42MjYtLjk5NC0zLjkwMy0yLjA1OWExNy43MTcgMTcuNzE3IDAgMCAxIDIuOTgtLjI0OGMuNzQ2IDAgMS4zODUuMDM1IDEuODEuMTQyLjQ5Ny4xMDYgMS4yNzguNDI2IDEuMSAxLjM0OHptLTcuNTI0LTEuNjY4YTM4LjAxIDM4LjAxIDAgMCAwLTIuOTQ1LjY3NCAzOS42OCAzOS42OCAwIDAgMC0yLjUyLjc0NSA0MC4wNSA0MC4wNSAwIDAgMCAxLjIwNy0yLjU1NWMuNDI2LS45OTQuNzgtMi4wMjMgMS4xMzYtMi45ODEuMzU0LjYwMy43NDUgMS4yMDcgMS4xMzUgMS43MzlhNTAuMTI3IDUwLjEyNyAwIDAgMCAxLjk4NyAyLjM3OHpNMTAuMDM4IDEuNDZhLjc2OC43NjggMCAwIDEgLjY3NC0uNDI1Yy43NDUgMCAuODg3Ljg1MS44ODcgMS41MjYgMCAxLjEzNS0uMzU1IDIuODc0LS45NTggNC44NjEtMS4wMy0yLjc2OC0xLjEtNS4wNzQtLjYwMy01Ljk2MnpNNi4xMzQgMTcuOTk3Yy0xLjgxIDIuOTgxLTMuNTQ5IDQuODI2LTQuNjEzIDQuODI2YS44NzIuODcyIDAgMCAxLS41MzItLjE3N2MtLjIxMy0uMjEzLS4zMi0uNDYxLS4yNDktLjc0NS4yMTMtMS4wNjUgMi4yNzEtMi41NTUgNS4zOTQtMy45MDRaIi8%2BPC9zdmc%2B)](https://juhbukhari.vercel.app/resume.pdf)
-[![Case Study](https://img.shields.io/badge/Case_Study-7C3AED?style=flat-square&logo=readthedocs&logoColor=white)](https://juhbukhari.vercel.app/case-study)
+[![Case Study](https://img.shields.io/badge/Case_Study-7C3AED?style=flat-square&logo=readthedocs&logoColor=white)](https://juhbukhari.vercel.app/talentnix)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2bxml;base64,PHN2ZyBmaWxsPSIjZmZmIiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D)](https://linkedin.com/in/jawad-ul-hadi)
 [![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=flat-square&logo=gitlab&logoColor=white)](https://gitlab.com/JawadulHadi)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/19086162/jawad-ul-hadi)

@@ -1,6 +1,17 @@
 # Verified credentials
 
-**74 verified certifications** across cloud platforms, AI/ML, backend engineering, and enterprise systems.
+This page lists **75 verified certifications**, with credential IDs, across cloud platforms, AI/ML, backend engineering, and enterprise systems. The full current list, 98 credentials, is on the [credentials page](https://juhbukhari.vercel.app/credentials).
+
+| Issuer | On this page |
+| --- | --- |
+| LinkedIn Learning | 23 |
+| Google Cloud Skills Boost | 22 |
+| IBM | 15 |
+| Anthropic | 7 |
+| Microsoft Learning | 6 |
+| Coursera | 1 |
+| Udemy | 1 |
+| **Total** | **75** |
 
 ## Anthropic
 
