@@ -23,7 +23,7 @@
 **Eight-plus years building multi-tenant SaaS backends in NestJS, TypeScript, and PostgreSQL. I design AI features to fail predictably: a three-tier fallback of retry, retrieval, and a rule-based floor keeps them working through provider outages. Lead Backend Developer at MicroAgility until August 2026, now a part-time consultant there and looking for a full-time role. Based in Islamabad (UTC+5), used to North American working hours.**
 
 > [!IMPORTANT]
-> **Case study · [Designing for AI Failure](https://juh-bukhari.vercel.app/case-study)**
+> **Case study · [Designing for AI Failure](https://juhbukhari.vercel.app/case-study)**
 > How the Talentnix AI gateway kept answering through live LLM outages: Retry across OpenAI, Gemini and Anthropic → RAG Fallback → Rule-Based Floor. Result: **zero AI failures during live LLM outages**.
 
 ### Impact, in numbers
@@ -67,7 +67,10 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 | Project | What it does | Link |
 | --- | --- | --- |
 | Omni.io | Multi-tenant RAG support engine with a three-tier resilience ladder, Postgres row-level security isolation, an embeddable widget, and an MCP server. |[Live ↗](https://omniio.onrender.com) · [Source](https://github.com/JawadulHadi/omni-io) |
-| TalntFlow AI | Lightweight ATS with a Kanban pipeline, STAR scorecards, hiring analytics, and an approval-based recruiting agent on Claude with a rules fallback. | [Live ↗](https://talntflow-ai.vercel.app) · [Source](https://github.com/JawadulHadi/talentflow-ai) |
+| Multi-tenant RLS | NestJS API where PostgreSQL row-level security enforces tenant isolation, with no tenant filter in application queries. | [Source](https://github.com/JawadulHadi/nest-multitenant-rls) |
+| LLM Provider Gateway | TypeScript layer over any LLM: retry, timeout, circuit breaker, provider fallback, cost tracking and validated JSON. | [Source](https://github.com/JawadulHadi/llm-provider-gateway) |
+| Webhook Gateway | NestJS and BullMQ service that verifies, deduplicates and delivers webhooks with retries, backoff and a dead-letter list. | [Source](https://github.com/JawadulHadi/nest-webhook-gateway) |
+| TalentFlow AI | Lightweight ATS with a Kanban pipeline, STAR scorecards, hiring analytics, and an approval-based recruiting agent on Claude with a rules fallback. | [Live ↗](https://talntflow-ai.vercel.app) · [Source](https://github.com/JawadulHadi/talentflow-ai) |
 | Scanwise | Turns scans, PDFs, and Office files into one cited summary and a source-grounded chat, with on-device OCR. | [Live ↗](https://scanwise-io.vercel.app) · [Source](https://github.com/JawadulHadi/scanwise) |
 | Catchbox | Human-in-the-loop safety net for web scrapers: failed scrapes land in an inbox, a person fixes them, and only approved records count as data. | [Live ↗](https://catch-box.vercel.app) · [Source](https://github.com/JawadulHadi/catch-box) |
 | Scrapefix | The first build of the scraper-triage dashboard: fix queue, record review, and a personal ingest key for any scraper. | [Live ↗](https://scrapio.lovable.app) · [Source](https://github.com/JawadulHadi/scrapio) |
@@ -140,7 +143,7 @@ Personal builds, public and verifiable. Client systems are under NDA, so they ap
 · IBM 14 
 · Anthropic 7 
 · Microsoft Learning 6  
-→ [credentials](https://juh-bukhari.vercel.app/credentials) · [Certifications](./CERTIFICATIONS.md)
+→ [credentials](https://juhbukhari.vercel.app/credentials) · [Certifications](./CERTIFICATIONS.md)
 
 <div align="center">
 
